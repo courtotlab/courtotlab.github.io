@@ -699,6 +699,7 @@
   orcid: 0000-0002-9551-6370
   plugin: sources.py
   file: sources.yaml
+  type: paper
   image: https://www.ebi.ac.uk/biosamples/images/logo_biosamples.png
 - id: doi:10.1101/2021.11.27.21266944
   title: 'The GA4GH Phenopacket schema: A computable representation of clinical data
@@ -757,6 +758,7 @@
   orcid: 0000-0002-9551-6370
   plugin: sources.py
   file: sources.yaml
+  type: paper
   image: http://phenopackets.org/site/PhenoPackets_Logo.png
 - id: doi:10.1016/j.xgen.2021.100031
   title: Empirical validation of an automated approach to data use oversight
@@ -1090,6 +1092,7 @@
   orcid: 0000-0002-9551-6370
   plugin: sources.py
   file: sources.yaml
+  type: paper
   image: https://raw.githubusercontent.com/EBISPOT/DUO/master/doc/figs/DUO_logo_white_background.png
 - id: doi:10.1093/database/baab069
   title: 'OBO Foundry in 2021: operationalizing open data principles to evaluate ontologies'
@@ -1569,6 +1572,7 @@
   orcid: 0000-0002-9551-6370
   plugin: sources.py
   file: sources.yaml
+  type: paper
   image: https://upload.wikimedia.org/wikipedia/commons/6/69/McArthur_Lab_Logo.png
 - id: doi:10.1186/s13326-017-0126-0
   title: Dead simple OWL design patterns
@@ -2086,6 +2090,7 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: other-id:thesis-ubc-2014
+  type: paper
   title: 'Semantic models in biomedicine: Building interoperating ontologies for biomedical
     data representation and processing in pharmacovigilance'
   authors:
@@ -2097,6 +2102,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:owled-2008-obi
+  type: paper
   title: The OWL of Biomedical Investigations
   authors:
   - "M\xE9lanie Courtot"
@@ -2114,6 +2120,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:bioontologies-2010-vaccine
+  type: paper
   title: Ontology representation and ANOVA analysis of vaccine protection investigation
   authors:
   - Yongqun He
@@ -2137,6 +2144,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:icbo-2011-obo-foundry
+  type: paper
   title: Building the OBO Foundry - One Policy at a Time
   authors:
   - "M\xE9lanie Courtot"
@@ -2149,6 +2157,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:icbo-2011-adverse-events
+  type: paper
   title: 'Reporting Adverse Events: Basis for a Common Representation'
   authors:
   - "M\xE9lanie Courtot"
@@ -2160,6 +2169,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:icbo-2013-diagnostic-criteria
+  type: paper
   title: Diagnostic criteria and clinical guidelines standardization to automate case
     classification
   authors:
@@ -2174,6 +2184,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:escec-2007-kinetics
+  type: paper
   title: Adding semantics in kinetics models of biochemical pathways
   authors:
   - "Nicolas Le Nov\xE8re"
@@ -2186,6 +2197,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:swat4ls-2015-go-views
+  type: paper
   title: 'Cell, Chemical and Anatomical Views of the Gene Ontology: Mapping to a Roche
     Controlled Vocabulary'
   authors:
@@ -2200,6 +2212,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:swat4ls-2015-uniprot-goa
+  type: paper
   title: 'UniProt-GOA: A central resource for data integration and GO annotation'
   authors:
   - "M\xE9lanie Courtot"
@@ -2214,6 +2227,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:swat4ls-2016-slim-o-matic
+  type: paper
   title: 'Slim-o-matic: A semi-automated way to generate Gene Ontology slims'
   authors:
   - "M\xE9lanie Courtot"
@@ -2227,6 +2241,7 @@
   plugin: sources.py
   file: sources.yaml
 - id: other-id:icbo-2016-ten-simple-rules
+  type: paper
   title: Ten simple rules for biomedical ontology development
   authors:
   - "M\xE9lanie Courtot"
