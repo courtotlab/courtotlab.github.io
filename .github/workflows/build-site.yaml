@@ -15,6 +15,10 @@ env:
 permissions:
   contents: write
 
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
 jobs:
   build-site:
     runs-on: ubuntu-22.04
