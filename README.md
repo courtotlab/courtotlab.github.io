@@ -6,7 +6,7 @@ Prior to joining OICR in January 2022, I was the metadata standards coordinator 
 
 After receiving a BSc in Biochemistry and Master in Computer Science (2002) from the Université Louis Pasteur, in Strasbourg, France, I spent several years in different countries working as an international consultant/software developer. I rejoined academia in 2009 to start my PhD in Bioinformatics (graduated 2014) from the University of British Columbia, and did postdoctoral research at Simon Fraser University, before joining EMBL-EBI in June 2015 to lead the Gene Ontology (GO) editorial office and the Gene Ontology Annotation (GOA) projects.
 
-I can be found on twitter, @mcourtot, where I often post about science, equity and diversity, food and silly things me or my children do.
+I love talking about science, equity and diversity, food and silly things me or my children do.
 
 Visit **[courtotlab.genomeinformatics.org](https://courtotlab.genomeinformatics.org)** 🚀
 
