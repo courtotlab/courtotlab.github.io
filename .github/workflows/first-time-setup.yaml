@@ -80,7 +80,7 @@ jobs:
           " > README.md
 
       - name: Personalize Jekyll config for user
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           script: |
             const { readFileSync, writeFileSync } = require("fs");
@@ -97,7 +97,7 @@ jobs:
             writeFileSync(file, contents);
 
       - name: Personalize homepage for user
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           script: |
             const { readFileSync, writeFileSync } = require("fs");

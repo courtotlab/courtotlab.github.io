@@ -34,7 +34,7 @@ jobs:
 
       # update link to site in readme
       - name: Update readme
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           script: |
             const { readFileSync, writeFileSync } = require("fs");
