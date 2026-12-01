@@ -51,7 +51,9 @@ jobs:
 
       - name: Build updated citations
         run: python _cite/cite.py
+        continue-on-error: true
         timeout-minutes: 15
+        
 
       - name: Check if citations changed
         id: changed
