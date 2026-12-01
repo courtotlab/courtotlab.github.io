@@ -3,18 +3,22 @@
 
 
 - id: doi:10.1101/2021.11.27.21266944
+  type: paper
   image: http://phenopackets.org/site/PhenoPackets_Logo.png
 
 
 
 - id: doi:10.1093/nar/gkab1046
+  type: paper
   image: https://www.ebi.ac.uk/biosamples/images/logo_biosamples.png
 
 
 - id: doi:10.1016/j.xgen.2021.100028
+  type: paper
   image: https://raw.githubusercontent.com/EBISPOT/DUO/master/doc/figs/DUO_logo_white_background.png
 
 - id: doi:10.1093/nar/gkw1004
+  type: paper
   date: '2016-10-26'
   image: https://upload.wikimedia.org/wikipedia/commons/6/69/McArthur_Lab_Logo.png
 
@@ -22,6 +26,7 @@
   # ---- Conference proceedings and thesis (added by hand) ----
 
 - id: other-id:thesis-ubc-2014
+  type: paper
   title: 'Semantic models in biomedicine: Building interoperating ontologies for biomedical data representation and processing in pharmacovigilance'
   authors:
     - Mélanie Courtot
@@ -31,6 +36,7 @@
   image: https://cdn.freebiesupply.com/logos/large/2x/ubc-logo-png-transparent.png
 
 - id: other-id:owled-2008-obi
+  type: paper
   title: The OWL of Biomedical Investigations
   authors:
     - Mélanie Courtot
@@ -47,6 +53,7 @@
   image: http://webont.org/owled/owl.png
 
 - id: other-id:bioontologies-2010-vaccine
+  type: paper
   title: Ontology representation and ANOVA analysis of vaccine protection investigation
   authors:
     - Yongqun He
@@ -69,6 +76,7 @@
   image: https://www.researchgate.net/profile/Yongqun-He/publication/257869977/figure/fig4/AS:293941552402453@1447092535422/Ontological-representation-of-a-vaccine-protection-assay-and-related-variables-The_Q320.jpg
 
 - id: other-id:icbo-2011-obo-foundry
+  type: paper
   title: Building the OBO Foundry - One Policy at a Time
   authors:
     - Mélanie Courtot
@@ -80,6 +88,7 @@
   link: http://europepmc.org/abstract/CTX/C7513
 
 - id: other-id:icbo-2011-adverse-events
+  type: paper
   title: 'Reporting Adverse Events: Basis for a Common Representation'
   authors:
     - Mélanie Courtot
@@ -90,6 +99,7 @@
   link: http://europepmc.org/abstract/CTX/C7514
 
 - id: other-id:icbo-2013-diagnostic-criteria
+  type: paper
   title: Diagnostic criteria and clinical guidelines standardization to automate case classification
   authors:
     - Mélanie Courtot
@@ -102,6 +112,7 @@
   link: http://europepmc.org/abstract/CTX/C7515
 
 - id: other-id:escec-2007-kinetics
+  type: paper
   title: Adding semantics in kinetics models of biochemical pathways
   authors:
     - Nicolas Le Novère
@@ -112,6 +123,7 @@
   link: http://europepmc.org/abstract/CTX/C7516
 
 - id: other-id:swat4ls-2015-go-views
+  type: paper
   title: 'Cell, Chemical and Anatomical Views of the Gene Ontology: Mapping to a Roche Controlled Vocabulary'
   authors:
     - David Osumi-Sutherland
@@ -124,6 +136,7 @@
   link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84964088684&partnerID=MN8TOARS
 
 - id: other-id:swat4ls-2015-uniprot-goa
+  type: paper
   title: 'UniProt-GOA: A central resource for data integration and GO annotation'
   authors:
     # Scholar truncated this list. Complete it from the paper.
@@ -138,6 +151,7 @@
   link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84964000629&partnerID=MN8TOARS
 
 - id: other-id:swat4ls-2016-slim-o-matic
+  type: paper
   title: 'Slim-o-matic: A semi-automated way to generate Gene Ontology slims'
   authors:
     # Scholar truncated this list. Complete it from the paper.
@@ -151,6 +165,7 @@
   link: http://www.scopus.com/inward/record.url?eid=2-s2.0-85016220417&partnerID=MN8TOARS
 
 - id: other-id:icbo-2016-ten-simple-rules
+  type: paper
   title: Ten simple rules for biomedical ontology development
   authors:
     - Mélanie Courtot
