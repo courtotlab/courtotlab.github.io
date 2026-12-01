@@ -133,15 +133,6 @@
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1038/41597.2052-4463
-  title: Scientific Data
-  authors: []
-  publisher: Springer Science and Business Media LLC
-  date: ''
-  link: https://doi.org/hchhpp
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.2196/preprints.89995
   title: 'Using GPT-4 to Automate the Generation of Lay Summaries for Cancer Publications:
     Human-centric Quantitative and Qualitative Evaluation (Preprint)'
@@ -1413,59 +1404,6 @@
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
-- id: "doi:10.1162/dint_r_00024\_"
-  title: 'FAIR Principles: Interpretations and Implementation                     Considerations'
-  authors:
-  - Annika Jacobsen
-  - Ricardo de Miranda Azevedo
-  - Nick Juty
-  - Dominique Batista
-  - Simon Coles
-  - Ronald Cornet
-  - "M\xE9lanie Courtot"
-  - "Merc\xE8 Crosas"
-  - Michel Dumontier
-  - Chris T. Evelo
-  - Carole Goble
-  - Giancarlo Guizzardi
-  - Karsten Kryger Hansen
-  - Ali Hasnain
-  - Kristina Hettne
-  - Jaap Heringa
-  - Rob W.W. Hooft
-  - Melanie Imming
-  - Keith G. Jeffery
-  - Rajaram Kaliyaperumal
-  - Martijn G. Kersloot
-  - Christine R. Kirkpatrick
-  - Tobias Kuhn
-  - Ignasi Labastida
-  - Barbara Magagna
-  - Peter McQuilton
-  - Natalie Meyers
-  - Annalisa Montesanti
-  - Mirjam van Reisen
-  - Philippe Rocca-Serra
-  - Robert Pergl
-  - Susanna-Assunta Sansone
-  - Luiz Olavo Bonino da Silva Santos
-  - Juliane Schneider
-  - George Strawn
-  - Mark Thompson
-  - Andra Waagmeester
-  - Tobias Weigel
-  - Mark D. Wilkinson
-  - Egon L. Willighagen
-  - Peter Wittenburg
-  - Marco Roos
-  - Barend Mons
-  - Erik Schultes
-  publisher: Data Intelligence
-  date: '2020-01-01'
-  link: https://doi.org/ggx5cm
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.5281/zenodo.3238496
   title: CORBEL Prototype implementation of distributed automated data access request,
     review and authorization and delivery systems
@@ -1719,68 +1657,6 @@
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
-- id: pmid:27899567
-  title: Expansion of the Gene Ontology knowledgebase and resources.
-  authors: []
-  publisher: Nucleic acids research
-  date: '2022-05-25'
-  link: http://europepmc.org/abstract/med/27899567
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: pmid:27789705
-  title: 'CARD 2017: expansion and model-centric curation of the comprehensive antibiotic
-    resistance database.'
-  authors:
-  - Baofeng Jia
-  - Amogelang R Raphenya
-  - Brian Alcock
-  - Nicholas Waglechner
-  - Peiyao Guo
-  - Kara K Tsang
-  - Briony A Lago
-  - Biren M Dave
-  - Sheldon Pereira
-  - Arjun N Sharma
-  - Sachin Doshi
-  - "M\xE9lanie Courtot"
-  - Raymond Lo
-  - Laura E Williams
-  - Jonathan G Frye
-  - Tariq Elsayegh
-  - Daim Sardar
-  - Erin L Westman
-  - Andrew C Pawlowski
-  - Timothy A Johnson
-  - Fiona S L Brinkman
-  - Gerard D Wright
-  - Andrew G McArthur
-  publisher: Nucleic acids research
-  date: '2022-05-25'
-  link: http://europepmc.org/abstract/med/27789705
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: pmid:27733503
-  title: 'Ontobee: A linked ontology data server to support ontology term dereferencing,
-    linkage, query and integration.'
-  authors:
-  - Edison Ong
-  - Zuoshuang Xiang
-  - Bin Zhao
-  - Yue Liu
-  - Yu Lin
-  - Jie Zheng
-  - Chris Mungall
-  - "M\xE9lanie Courtot"
-  - Alan Ruttenberg
-  - Yongqun He
-  publisher: Nucleic acids research
-  date: '2022-05-25'
-  link: http://europepmc.org/abstract/med/27733503
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1093/database/baw055
   title: 'From data repositories to submission portals: rethinking the role of domain-specific
     databases in CollecTF'
@@ -1799,22 +1675,6 @@
   publisher: Database
   date: '2016-01-01'
   link: https://doi.org/grxfj9
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: eid:2-s2.0-85016220417
-  title: 'Slim-o-matic: A semi-automated way to generate Gene Ontology slims'
-  publisher: CEUR Workshop Proceedings
-  date: '2022-05-25'
-  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-85016220417&partnerID=MN8TOARS
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: eid:2-s2.0-85018758389
-  title: Ten simple rules for biomedical ontology development
-  publisher: CEUR Workshop Proceedings
-  date: '2022-05-25'
-  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-85018758389&partnerID=MN8TOARS
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
@@ -1975,22 +1835,6 @@
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
-- id: eid:2-s2.0-84964088684
-  title: Cell, chemical and anatomical views of the gene ontology
-  publisher: CEUR Workshop Proceedings
-  date: '2022-05-25'
-  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84964088684&partnerID=MN8TOARS
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: eid:2-s2.0-84964000629
-  title: 'UniProt-GOA: A central resource for data integration and GO annotation'
-  publisher: CEUR Workshop Proceedings
-  date: '2022-05-25'
-  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84964000629&partnerID=MN8TOARS
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1371/journal.pone.0092632
   title: 'The Logic of Surveillance Guidelines: An Analysis of Vaccine Adverse Event
     Reports from an Ontological Perspective'
@@ -2001,32 +1845,6 @@
   publisher: PLoS ONE
   date: '2014-03-25'
   link: https://doi.org/gtcf7m
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: eid:2-s2.0-84922763951
-  title: Diagnostic criteria and clinical guidelines standardization to automate case
-    classification
-  publisher: CEUR Workshop Proceedings
-  date: '2022-05-25'
-  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84922763951&partnerID=MN8TOARS
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: other-id:c7515
-  title: Diagnostic criteria and clinical guidelines standardization to automate case
-    classification.
-  publisher: 'CEURS proceedings: International Conference on Biomedical Ontologies'
-  date: '2022-05-27'
-  link: http://europepmc.org/abstract/CTX/C7515
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: eid:2-s2.0-84891942456
-  title: Building the OBO Foundry-One Policy at a Time
-  publisher: 'CEURS proceedings: International Conference on Biomedical Ontologies'
-  date: '2022-05-31'
-  link: http://europepmc.org/abstract/CTX/C7513
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
@@ -2082,22 +1900,6 @@
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
-- id: other-id:c7514
-  title: 'Reporting Adverse Events: Basis for a Common Representation.'
-  publisher: 'CEURS proceedings: International Conference on Biomedical Ontologies'
-  date: '2022-05-27'
-  link: http://europepmc.org/abstract/CTX/C7514
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: eid:2-s2.0-84891959281
-  title: 'Reporting adverse events: Basis for a common representation'
-  publisher: CEUR Workshop Proceedings
-  date: '2022-05-25'
-  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84891959281&partnerID=MN8TOARS
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1186/2041-1480-1-S1-S7
   title: Modeling biomedical experimental processes with OBI
   authors:
@@ -2134,14 +1936,6 @@
   publisher: BMC Research Notes
   date: '2010-06-22'
   link: https://doi.org/fvc62m
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: eid:2-s2.0-84872831891
-  title: Ontology representation and ANOVA analysis of vaccine protection investigation
-  publisher: 'Bio-Ontologies 2010: Semantic Applications in Life Sciences'
-  date: '2022-05-31'
-  link: http://europepmc.org/abstract/CTX/C7512
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
@@ -2256,23 +2050,6 @@
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
-- id: eid:2-s2.0-84885705904
-  title: The OWL of Biomedical Investigations
-  publisher: 'Proceedings of the Fifth OWLED Workshop on OWL: Experiences and Directions'
-  date: '2022-05-31'
-  link: http://europepmc.org/abstract/CTX/C7511
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
-- id: other-id:c7516
-  title: Adding semantics in kinetics models of biochemical pathways
-  publisher: Proceedings of the 2nd International Symposium on experimental standard
-    conditions of enzyme characterizations
-  date: '2022-05-27'
-  link: http://europepmc.org/abstract/CTX/C7516
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1093/nar/gkj092
   title: 'BioModels Database: a free, centralized database of curated, published,
     quantitative kinetic models of biochemical and cellular systems'
@@ -2308,11 +2085,155 @@
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
-- id: other-id:c7517
+- id: other-id:thesis-ubc-2014
   title: 'Semantic models in biomedicine: Building interoperating ontologies for biomedical
     data representation and processing in pharmacovigilance'
-  date: '2022-05-27'
-  link: http://europepmc.org/abstract/CTX/C7517
-  orcid: 0000-0002-9551-6370
-  plugin: orcid.py
-  file: orcid.yaml
+  authors:
+  - "M\xE9lanie Courtot"
+  publisher: University of British Columbia
+  date: '2014-05-22'
+  link: https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0167454
+  image: https://cdn.freebiesupply.com/logos/large/2x/ubc-logo-png-transparent.png
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:owled-2008-obi
+  title: The OWL of Biomedical Investigations
+  authors:
+  - "M\xE9lanie Courtot"
+  - William J. Bug
+  - Frank Gibson
+  - Allyson L. Lister
+  - James Malone
+  - Daniel Schober
+  - Ryan R Brinkman
+  - Alan Ruttenberg
+  publisher: 'Proceedings of the Fifth OWLED Workshop on OWL: Experiences and Directions'
+  date: '2008-10-26'
+  link: http://europepmc.org/abstract/CTX/C7511
+  image: http://webont.org/owled/owl.png
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:bioontologies-2010-vaccine
+  title: Ontology representation and ANOVA analysis of vaccine protection investigation
+  authors:
+  - Yongqun He
+  - Zuoshuang Xiang
+  - Thomas Todd
+  - "M\xE9lanie Courtot"
+  - Ryan Brinkman
+  - Jie Zheng
+  - Christian J. Stoeckert Jr.
+  - James Malone
+  - Philippe Rocca-Serra
+  - Susanna Assunta Sansone
+  - Jennifer Fostel
+  - Larisa N. Soldatova
+  - Bjoern Peters
+  - Alan Ruttenberg
+  publisher: 'Bio-Ontologies 2010: Semantic Applications in Life Sciences'
+  date: '2010-07-09'
+  link: http://europepmc.org/abstract/CTX/C7512
+  image: https://www.researchgate.net/profile/Yongqun-He/publication/257869977/figure/fig4/AS:293941552402453@1447092535422/Ontological-representation-of-a-vaccine-protection-assay-and-related-variables-The_Q320.jpg
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:icbo-2011-obo-foundry
+  title: Building the OBO Foundry - One Policy at a Time
+  authors:
+  - "M\xE9lanie Courtot"
+  - Christopher Mungall
+  - Ryan R. Brinkman
+  - Alan Ruttenberg
+  publisher: International Conference on Biomedical Ontology (ICBO)
+  date: '2011-01-01'
+  link: http://europepmc.org/abstract/CTX/C7513
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:icbo-2011-adverse-events
+  title: 'Reporting Adverse Events: Basis for a Common Representation'
+  authors:
+  - "M\xE9lanie Courtot"
+  - Ryan R. Brinkman
+  - Alan Ruttenberg
+  publisher: International Conference on Biomedical Ontology (ICBO)
+  date: '2011-01-01'
+  link: http://europepmc.org/abstract/CTX/C7514
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:icbo-2013-diagnostic-criteria
+  title: Diagnostic criteria and clinical guidelines standardization to automate case
+    classification
+  authors:
+  - "M\xE9lanie Courtot"
+  - Jie Zheng
+  - Christian J. Stoeckert Jr.
+  - Ryan R. Brinkman
+  - Alan Ruttenberg
+  publisher: International Conference on Biomedical Ontology (ICBO)
+  date: '2013-01-01'
+  link: http://europepmc.org/abstract/CTX/C7515
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:escec-2007-kinetics
+  title: Adding semantics in kinetics models of biochemical pathways
+  authors:
+  - "Nicolas Le Nov\xE8re"
+  - "M\xE9lanie Courtot"
+  - Camille Laibe
+  publisher: Proceedings of the 2nd International Symposium on experimental standard
+    conditions of enzyme characterizations
+  date: '2007-01-01'
+  link: http://europepmc.org/abstract/CTX/C7516
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:swat4ls-2015-go-views
+  title: 'Cell, Chemical and Anatomical Views of the Gene Ontology: Mapping to a Roche
+    Controlled Vocabulary'
+  authors:
+  - David Osumi-Sutherland
+  - Enrico Ponta
+  - "M\xE9lanie Courtot"
+  - Helen Parkinson
+  - Laura Badi
+  publisher: SWAT4LS
+  date: '2015-01-01'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84964088684&partnerID=MN8TOARS
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:swat4ls-2015-uniprot-goa
+  title: 'UniProt-GOA: A central resource for data integration and GO annotation'
+  authors:
+  - "M\xE9lanie Courtot"
+  - A Shypitsyna
+  - E Speretta
+  - A Holmes
+  - T Sawford
+  - T Wardell
+  publisher: SWAT4LS
+  date: '2015-01-01'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84964000629&partnerID=MN8TOARS
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:swat4ls-2016-slim-o-matic
+  title: 'Slim-o-matic: A semi-automated way to generate Gene Ontology slims'
+  authors:
+  - "M\xE9lanie Courtot"
+  - AL Mitchell
+  - M Scheremetjew
+  - "JP Gonz\xE1lez"
+  - LI Furlong
+  publisher: SWAT4LS
+  date: '2016-01-01'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-85016220417&partnerID=MN8TOARS
+  plugin: sources.py
+  file: sources.yaml
+- id: other-id:icbo-2016-ten-simple-rules
+  title: Ten simple rules for biomedical ontology development
+  authors:
+  - "M\xE9lanie Courtot"
+  - James Malone
+  - Christopher Mungall
+  publisher: ICBO/BioCreative
+  date: '2016-01-01'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-85018758389&partnerID=MN8TOARS
+  plugin: sources.py
+  file: sources.yaml
