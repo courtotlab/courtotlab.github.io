@@ -2,7 +2,7 @@
 title: Recent publications
 author: melanie-courtot
 tags: publication
-image: images/20240509_team.jpg
+image: images/2026_lab_members.jpg
 ---
 
 Some recent papers that the lab contributed to:
