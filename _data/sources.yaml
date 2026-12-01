@@ -19,6 +19,154 @@
   image: https://upload.wikimedia.org/wikipedia/commons/6/69/McArthur_Lab_Logo.png
 
 
+  # ---- Conference proceedings and thesis (added by hand) ----
+
+- id: other-id:thesis-ubc-2014
+  title: 'Semantic models in biomedicine: Building interoperating ontologies for biomedical data representation and processing in pharmacovigilance'
+  authors:
+    - Mélanie Courtot
+  publisher: University of British Columbia
+  date: '2014-05-22'
+  link: https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0167454
+  image: https://cdn.freebiesupply.com/logos/large/2x/ubc-logo-png-transparent.png
+
+- id: other-id:owled-2008-obi
+  title: The OWL of Biomedical Investigations
+  authors:
+    - Mélanie Courtot
+    - William J. Bug
+    - Frank Gibson
+    - Allyson L. Lister
+    - James Malone
+    - Daniel Schober
+    - Ryan R Brinkman
+    - Alan Ruttenberg
+  publisher: 'Proceedings of the Fifth OWLED Workshop on OWL: Experiences and Directions'
+  date: '2008-10-26'
+  link: http://europepmc.org/abstract/CTX/C7511
+  image: http://webont.org/owled/owl.png
+
+- id: other-id:bioontologies-2010-vaccine
+  title: Ontology representation and ANOVA analysis of vaccine protection investigation
+  authors:
+    - Yongqun He
+    - Zuoshuang Xiang
+    - Thomas Todd
+    - Mélanie Courtot
+    - Ryan Brinkman
+    - Jie Zheng
+    - Christian J. Stoeckert Jr.
+    - James Malone
+    - Philippe Rocca-Serra
+    - Susanna Assunta Sansone
+    - Jennifer Fostel
+    - Larisa N. Soldatova
+    - Bjoern Peters
+    - Alan Ruttenberg
+  publisher: 'Bio-Ontologies 2010: Semantic Applications in Life Sciences'
+  date: '2010-07-09'
+  link: http://europepmc.org/abstract/CTX/C7512
+  image: https://www.researchgate.net/profile/Yongqun-He/publication/257869977/figure/fig4/AS:293941552402453@1447092535422/Ontological-representation-of-a-vaccine-protection-assay-and-related-variables-The_Q320.jpg
+
+- id: other-id:icbo-2011-obo-foundry
+  title: Building the OBO Foundry - One Policy at a Time
+  authors:
+    - Mélanie Courtot
+    - Christopher Mungall
+    - Ryan R. Brinkman
+    - Alan Ruttenberg
+  publisher: International Conference on Biomedical Ontology (ICBO)
+  date: '2011-01-01'
+  link: http://europepmc.org/abstract/CTX/C7513
+
+- id: other-id:icbo-2011-adverse-events
+  title: 'Reporting Adverse Events: Basis for a Common Representation'
+  authors:
+    - Mélanie Courtot
+    - Ryan R. Brinkman
+    - Alan Ruttenberg
+  publisher: International Conference on Biomedical Ontology (ICBO)
+  date: '2011-01-01'
+  link: http://europepmc.org/abstract/CTX/C7514
+
+- id: other-id:icbo-2013-diagnostic-criteria
+  title: Diagnostic criteria and clinical guidelines standardization to automate case classification
+  authors:
+    - Mélanie Courtot
+    - Jie Zheng
+    - Christian J. Stoeckert Jr.
+    - Ryan R. Brinkman
+    - Alan Ruttenberg
+  publisher: International Conference on Biomedical Ontology (ICBO)
+  date: '2013-01-01'
+  link: http://europepmc.org/abstract/CTX/C7515
+
+- id: other-id:escec-2007-kinetics
+  title: Adding semantics in kinetics models of biochemical pathways
+  authors:
+    - Nicolas Le Novère
+    - Mélanie Courtot
+    - Camille Laibe
+  publisher: Proceedings of the 2nd International Symposium on experimental standard conditions of enzyme characterizations
+  date: '2007-01-01'
+  link: http://europepmc.org/abstract/CTX/C7516
+
+- id: other-id:swat4ls-2015-go-views
+  title: 'Cell, Chemical and Anatomical Views of the Gene Ontology: Mapping to a Roche Controlled Vocabulary'
+  authors:
+    - David Osumi-Sutherland
+    - Enrico Ponta
+    - Mélanie Courtot
+    - Helen Parkinson
+    - Laura Badi
+  publisher: SWAT4LS
+  date: '2015-01-01'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84964088684&partnerID=MN8TOARS
+
+- id: other-id:swat4ls-2015-uniprot-goa
+  title: 'UniProt-GOA: A central resource for data integration and GO annotation'
+  authors:
+    # Scholar truncated this list. Complete it from the paper.
+    - Mélanie Courtot
+    - A Shypitsyna
+    - E Speretta
+    - A Holmes
+    - T Sawford
+    - T Wardell
+  publisher: SWAT4LS
+  date: '2015-01-01'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-84964000629&partnerID=MN8TOARS
+
+- id: other-id:swat4ls-2016-slim-o-matic
+  title: 'Slim-o-matic: A semi-automated way to generate Gene Ontology slims'
+  authors:
+    # Scholar truncated this list. Complete it from the paper.
+    - Mélanie Courtot
+    - AL Mitchell
+    - M Scheremetjew
+    - JP González
+    - LI Furlong
+  publisher: SWAT4LS
+  date: '2016-01-01'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-85016220417&partnerID=MN8TOARS
+
+- id: other-id:icbo-2016-ten-simple-rules
+  title: Ten simple rules for biomedical ontology development
+  authors:
+    - Mélanie Courtot
+    - James Malone
+    - Christopher Mungall
+  publisher: ICBO/BioCreative
+  date: '2016-01-01'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-85018758389&partnerID=MN8TOARS
+
+
+
+
+
+  
+
+
 
  
 
