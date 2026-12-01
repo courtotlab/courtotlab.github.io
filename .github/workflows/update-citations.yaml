@@ -50,11 +50,9 @@ jobs:
           python -m pip install --upgrade --requirement ./_cite/requirements.txt
 
       - name: Build updated citations
-        run: python _cite/cite.py
-        continue-on-error: true
+        run: python _cite/cite.py || echo "::warning::cite.py reported errors, check the log"
         timeout-minutes: 15
         
-
       - name: Check if citations changed
         id: changed
         uses: tj-actions/verify-changed-files@v13
