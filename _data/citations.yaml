@@ -1,1164 +1,258 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: ceQ3BE0AAAAJ:isC4tDSrTZIC
-  title: 'The gene ontology resource: 20 years and still GOing strong'
+- id: doi:10.1016/s1470-2045(26)00302-5
+  title: 'Accelerating equitable cancer genomics and precision oncology in health
+    care and research: a Lancet Oncology Commission'
   authors:
-  - Gene Ontology Consortium
-  publisher: Nucleic acids research 47 (D1), D330-D338, 2019
-  date: '2019-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:isC4tDSrTZIC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:hFOr9nPyWt4C
-  title: 'CARD 2017: expansion and model-centric curation of the comprehensive antibiotic
-    resistance database'
+  - Raffaella Casolino
+  - Joaquin Mateo
+  - Elisabeth G E de Vries
+  - Amber Johns
+  - Melanie Courtot
+  - Rita T Lawlor
+  - Sandra Perdomo
+  - Stacy W Gray
+  - Raquel Perez-Lopez
+  - Clare Turnbull
+  - David Torrents
+  - Kerstin Noelle Vokinger
+  - Dilara Akhoundova
+  - Jean-Marc Bourque
+  - "Andr\xE9s F Cardona"
+  - Yoon Jung Chang
+  - Debyani Chakravarty
+  - Ievgeniia Chicherova
+  - Karen Ann Cranston
+  - Melissa Davis
+  - Amanda Drury
+  - Oskar Frisell
+  - Raquel Manzano Garcia
+  - Robert L Grossman
+  - Yosr Hamdi
+  - Simon Hediger
+  - Thomas Hofmarcher
+  - Oliver Hofmann
+  - Jakob Nikolas Kather
+  - Hannah Kim
+  - Kazuto Kato
+  - Bartha Maria Knoppers
+  - Kjong-Van Lehmann
+  - Dilani Lokuhetty
+  - Patricia M LoRusso
+  - Deborah Mascalzoni
+  - Nicola Mulder
+  - Travis Osterman
+  - Folakemi Odedina
+  - Aparna R Parikh
+  - Solomon Rotimi
+  - Brian Rous
+  - Shawn Sweeney
+  - Bhawna Sirohi
+  - Zbyslaw Sondka
+  - Ciara Staunton
+  - "Kjetil Task\xE9n"
+  - Alex Wagner
+  - C Benedikt Westphalen
+  - Jianmin Wu
+  - Joly Yann
+  - "Ma\u2019n H Zawati"
+  - Andrew V Biankin
+  - Takayuki Yoshino
+  - Lincoln Stein
+  - Mark Lawler
+  publisher: The Lancet Oncology
+  date: '2026-10-01'
+  link: https://doi.org/hcm79r
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.ebiom.2026.106480
+  title: 'Cancer genomic data systems in precision oncology: from integration to clinical
+    implementation'
   authors:
-  - B Jia
-  - AR Raphenya
-  - B Alcock
-  - N Waglechner
-  - P Guo
-  - KK Tsang
-  - BA Lago
-  - '...'
-  publisher: Nucleic acids research, gkw1004, 2016
-  date: '2016-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:hFOr9nPyWt4C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:ufrVoPGSRksC
-  title: The systems biology graphical notation
+  - David Torrents
+  - Oliver Hofmann
+  - Karen Ann Cranston
+  - Raffaella Casolino
+  - Andrew V. Biankin
+  - "Andr\xE9s F. Cardona"
+  - Robert L. Grossman
+  - Amber Johns
+  - Mark Lawler
+  - Kjong-Van Lehmann
+  - Raquel Manzano Garcia
+  - Nicola Mulder
+  - Travis Osterman
+  - Timothy Rebbeck
+  - Solomon Rotimi
+  - Zbyslaw Sondka
+  - Shawn Sweeney
+  - Samuel Volchenboum
+  - Alex Wagner
+  - Jianmin Wu
+  - Takayuki Yoshino
+  - "M\xE9lanie Courtot"
+  - Lincoln Stein
+  publisher: eBioMedicine
+  date: '2026-10-01'
+  link: https://doi.org/hct9d4
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.xgen.2026.101396
+  title: Voices from contributors to Cell Genomics
   authors:
-  - "NL Nov\xE8re"
-  - M Hucka
-  - H Mi
-  - S Moodie
-  - F Schreiber
-  - A Sorokin
-  - E Demir
-  - '...'
-  publisher: Nature biotechnology 27 (8), 735-741, 2009
-  date: '2009-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:ufrVoPGSRksC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:u5HHmVD_uO8C
-  title: 'BioModels Database: a free, centralized database of curated, published,
-    quantitative kinetic models of biochemical and cellular systems'
+  - "M\xE9lanie Courtot"
+  - Yukinori Okada
+  - Hae Kyung Im
+  - Vardhman Rakyan
+  - John Doench
+  - Jayne Hehir-Kwa
+  - Steven J.M. Jones
+  - Gael Cristofari
+  - Alison Motsinger-Reif
+  - Segun Fatumo
+  - Evan Eichler
+  - Christine R. Beck
+  - Michael C. Schatz
+  publisher: Cell Genomics
+  date: '2026-10-01'
+  link: https://doi.org/hct9d5
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.64898/2026.01.19.26344287
+  title: Benchmarking LLM-based Information Extraction Tools for Medical Documents
   authors:
-  - N Le Novere
-  - B Bornstein
-  - A Broicher
-  - M Courtot
-  - M Donizelli
-  - H Dharuri
-  - '...'
-  publisher: Nucleic acids research 34 (suppl_1), D689-D691, 2006
-  date: '2006-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:u5HHmVD_uO8C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:hC7cP41nSMkC
-  title: The ontology for biomedical investigations
+  - Aaron Yu
+  - Jochen Weile
+  - "M\xE9lanie Courtot"
+  publisher: openRxiv
+  date: '2026-01-22'
+  link: https://doi.org/hb2j6s
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/41597.2052-4463
+  title: Scientific Data
+  authors: []
+  publisher: Springer Science and Business Media LLC
+  date: ''
+  link: https://doi.org/hchhpp
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.2196/preprints.89995
+  title: 'Using GPT-4 to Automate the Generation of Lay Summaries for Cancer Publications:
+    Human-centric Quantitative and Qualitative Evaluation (Preprint)'
   authors:
-  - A Bandrowski
-  - R Brinkman
-  - M Brochhausen
-  - MH Brush
-  - B Bug
-  - '...'
-  publisher: PloS one 11 (4), e0154556, 2016
-  date: '2016-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:hC7cP41nSMkC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:GnPB-g6toBAC
-  title: 'FAIR principles: interpretations and implementation considerations'
+  - Emma Purdie
+  - Tony Yu
+  - Jochen Weile
+  - Diana Lemaire
+  - "M\xE9lanie Courtot"
+  publisher: JMIR Publications Inc.
+  date: '2025-12-23'
+  link: https://doi.org/hbk7cv
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41597-025-06068-4
+  title: The ICGC ARGO data dictionary for standardizing global cancer clinical data
   authors:
-  - A Jacobsen
-  - R de Miranda Azevedo
-  - N Juty
-  - D Batista
-  - S Coles
-  - R Cornet
-  - '...'
-  publisher: Data intelligence 2 (1-2), 10-29, 2020
-  date: '2020-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:GnPB-g6toBAC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:W7OEmFMy1HYC
-  title: Controlled vocabularies and semantics in systems biology
+  - Hardeep K. Nahal-Bose
+  - Peter Lichter
+  - Ursula Weber
+  - Lincoln D. Stein
+  - Rosita Bajari
+  - Linda Xiang
+  - Edmund Su
+  - Jon Eubank
+  - "Ciar\xE1n Sch\xFCtte"
+  - Christina K. Yung
+  - "M\xE9lanie Courtot"
+  publisher: Scientific Data
+  date: '2025-11-20'
+  link: https://doi.org/hct9d6
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2025.08.20.25334127
+  title: LLM-based data extraction for a large cancer registry, the Ontario Hereditary
+    Cancer Research Network
   authors:
-  - M Courtot
-  - N Juty
-  - "C Kn\xFCpfer"
-  - D Waltemath
-  - A Zhukova
-  - "A Dr\xE4ger"
-  - '...'
-  publisher: Molecular systems biology 7 (1), 543, 2011
-  date: '2011-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:W7OEmFMy1HYC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:d1gkVwhDpl0C
-  title: Modeling biomedical experimental processes with OBI
-  authors:
-  - RR Brinkman
-  - M Courtot
-  - D Derom
-  - JM Fostel
-  - Y He
-  - P Lord
-  - J Malone
-  - '...'
-  publisher: Journal of biomedical semantics 1 (Suppl 1), S7, 2010
-  date: '2010-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:d1gkVwhDpl0C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:J_g5lzvAfSwC
-  title: 'SBML Level 3: an extensible format for the exchange and reuse of biological
-    models'
-  authors:
-  - SM Keating
-  - D Waltemath
-  - "M K\xF6nig"
-  - F Zhang
-  - "A Dr\xE4ger"
-  - C Chaouiya
-  - '...'
-  publisher: Molecular systems biology 16 (8), e9110, 2020
-  date: '2020-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:J_g5lzvAfSwC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:rO6llkc54NcC
-  title: 'GA4GH: International policies and standards for data sharing across genomic
-    research and healthcare'
-  authors:
-  - HL Rehm
-  - AJH Page
-  - L Smith
-  - JB Adams
-  - G Alterovitz
-  - LJ Babb
-  - '...'
-  publisher: Cell genomics 1 (2), 2021
-  date: '2021-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:rO6llkc54NcC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:zYLM7Y9cAGgC
-  title: 'OntoFox: web-based support for ontology reuse'
-  authors:
-  - Z Xiang
-  - M Courtot
-  - RR Brinkman
-  - A Ruttenberg
-  - Y He
-  publisher: BMC research notes 3 (1), 175, 2010
-  date: '2010-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:zYLM7Y9cAGgC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:4DMP91E08xMC
-  title: Finding our way through phenotypes
-  authors:
-  - AR Deans
-  - SE Lewis
-  - E Huala
-  - SS Anzaldo
-  - M Ashburner
-  - JP Balhoff
-  - '...'
-  publisher: PLoS biology 13 (1), e1002033, 2015
-  date: '2015-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:4DMP91E08xMC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:35N4QoGY0k4C
-  title: 'OBO Foundry in 2021: operationalizing open data principles to evaluate ontologies'
-  authors:
-  - R Jackson
-  - N Matentzoglu
-  - JA Overton
-  - R Vita
-  - JP Balhoff
-  - PL Buttigieg
-  - '...'
-  publisher: Database 2021, baab069, 2021
-  date: '2021-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:35N4QoGY0k4C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:-f6ydRqryjwC
-  title: 'Ontobee: A linked ontology data server to support ontology term dereferencing,
-    linkage, query and integration'
-  authors:
-  - E Ong
-  - Z Xiang
-  - B Zhao
-  - Y Liu
-  - Y Lin
-  - J Zheng
-  - C Mungall
-  - M Courtot
-  - '...'
-  publisher: Nucleic acids research 45 (D1), D347-D352, 2017
-  date: '2017-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:-f6ydRqryjwC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:qjMakFHDy7sC
-  title: 'MIREOT: The minimum information to reference an external ontology term'
-  authors:
-  - M Courtot
-  - F Gibson
-  - AL Lister
-  - J Malone
-  - D Schober
-  - RR Brinkman
-  - '...'
-  publisher: Applied Ontology 6 (1), 23-33, 2011
-  date: '2011-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:qjMakFHDy7sC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:qxL8FJ1GzNcC
-  title: 'Structural genomics on membrane proteins: comparison of more than 100 GPCRs
-    in 3 expression systems'
-  authors:
-  - K Lundstrom
-  - R Wagner
-  - C Reinhart
-  - A Desmyter
-  - N Cherouati
-  - T Magnin
-  - '...'
-  publisher: Journal of structural and functional genomics 7 (2), 77-91, 2006
-  date: '2006-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:qxL8FJ1GzNcC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:TQgYirikUcIC
-  title: 'Identifiers for the 21st century: How to design, provision, and reuse persistent
-    identifiers to maximize utility and impact of life science data'
-  authors:
-  - JA McMurry
-  - N Juty
-  - N Blomberg
-  - T Burdett
-  - T Conlin
-  - N Conte
-  - M Courtot
-  - '...'
-  publisher: PLoS biology 15 (6), e2001414, 2017
-  date: '2017-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:TQgYirikUcIC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:RYcK_YlVTxYC
-  title: The european nucleotide archive in 2020
-  authors:
-  - PW Harrison
-  - A Ahamed
-  - R Aslam
-  - BTF Alako
-  - J Burgin
-  - N Buso
-  - '...'
-  publisher: Nucleic acids research 49 (D1), D82-D85, 2021
-  date: '2021-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:RYcK_YlVTxYC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:_Qo2XoVZTnwC
-  title: 'Prospects for fungal bioremediation of acidic radioactive waste sites: characterization
-    and genome sequence of Rhodotorula taiwanensis MD1149'
-  authors:
-  - R Tkavc
-  - VY Matrosova
-  - OE Grichenko
-  - "C Gostin\u010Dar"
-  - RP Volpe
-  - '...'
-  publisher: Frontiers in microbiology 8, 305317, 2018
-  date: '2018-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:_Qo2XoVZTnwC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:4OULZ7Gr8RgC
-  title: The GA4GH Phenopacket schema defines a computable representation of clinical
-    data
-  authors:
-  - JOB Jacobsen
-  - M Baudis
-  - GS Baynam
-  - JS Beckmann
-  - S Beltran
-  - '...'
-  publisher: Nature biotechnology 40 (6), 817-820, 2022
-  date: '2022-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:4OULZ7Gr8RgC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:4fKUyHm3Qg0C
-  title: 'MIREOT: the minimum information to reference an external ontology term'
-  authors:
-  - M Courtot
-  - F Gibson
-  - A Lister
-  - J Malone
-  - D Schober
-  - RR Brinkman
-  - '...'
-  publisher: Aug-2009, 2009
-  date: '2009-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:4fKUyHm3Qg0C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:OU6Ihb5iCvQC
-  title: "Basic Formal Ontology 2.0: Specification and user\u2019s guide"
-  authors:
-  - B Smith
-  - M Almeida
-  - J Bona
-  - M Brochhausen
-  - W Ceusters
-  - M Courtot
-  - '...'
-  publisher: 'National Center for Ontological Research: Buffalo, NY, USA, 50, 2015'
-  date: '2015-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:OU6Ihb5iCvQC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:e5wmG9Sq2KIC
-  title: Dead simple OWL design patterns
-  authors:
-  - D Osumi-Sutherland
-  - M Courtot
-  - JP Balhoff
-  - C Mungall
-  publisher: Journal of biomedical semantics 8 (1), 18, 2017
-  date: '2017-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:e5wmG9Sq2KIC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:zA6iFVUQeVQC
-  title: The Data Use Ontology to streamline responsible access to human biomedical
-    datasets
-  authors:
-  - J Lawson
-  - MN Cabili
-  - G Kerry
-  - T Boughtwood
-  - A Thorogood
-  - P Alper
-  - '...'
-  publisher: Cell Genomics 1 (2), 2021
-  date: '2021-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:zA6iFVUQeVQC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:k_IJM867U9cC
-  title: 'BioSamples database: an updated sample metadata hub'
-  authors:
-  - M Courtot
-  - L Cherubin
-  - A Faulconbridge
-  - D Vaughan
-  - M Green
-  - '...'
-  publisher: Nucleic acids research 47 (D1), D1172-D1178, 2019
-  date: '2019-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:k_IJM867U9cC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:iH-uZ7U-co4C
-  title: The integrated rapid infectious disease analysis (IRIDA) platform
-  authors:
-  - TC Matthews
-  - FR Bristow
-  - EJ Griffiths
-  - A Petkau
-  - J Adam
-  - D Dooley
-  - '...'
-  publisher: BioRxiv, 381830, 2018
-  date: '2018-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:iH-uZ7U-co4C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:IjCSPb-OGe4C
-  title: BioModels. net Web Services, a free and integrated toolkit for computational
-    modelling software
-  authors:
-  - C Li
-  - M Courtot
-  - "N Le Nov\xE8re"
-  - C Laibe
-  publisher: Briefings in bioinformatics 11 (3), 270-277, 2010
-  date: '2010-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:IjCSPb-OGe4C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:9yKSN-GCB0IC
-  title: Adding semantics in kinetics models of biochemical pathways
-  authors:
-  - N Le Novere
-  - M Courtot
-  - C Laibe
-  publisher: "Proceedings of the 2nd International Symposium on experimental standard\
-    \ \u2026, 2007"
-  date: '2007-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:9yKSN-GCB0IC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:ZHo1McVdvXMC
-  title: 'BioSamples database: FAIRer samples metadata to accelerate research data
-    management'
-  authors:
-  - M Courtot
-  - D Gupta
-  - I Liyanage
-  - F Xu
-  - T Burdett
-  publisher: Nucleic acids research 50 (D1), D1500-D1507, 2022
-  date: '2022-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:ZHo1McVdvXMC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:2osOgNQ5qMEC
-  title: The OWL of Biomedical Investigations.
-  authors:
-  - M Courtot
-  - WJ Bug
-  - F Gibson
-  - AL Lister
-  - J Malone
-  - D Schober
-  - '...'
-  publisher: OWLED 432, 2008
-  date: '2008-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:2osOgNQ5qMEC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:p2g8aNsByqUC
-  title: FAIR in action-a flexible framework to guide FAIRification
-  authors:
-  - D Welter
-  - N Juty
-  - P Rocca-Serra
-  - F Xu
-  - D Henderson
-  - W Gu
-  - J Strubel
-  - '...'
-  publisher: Scientific data 10 (1), 291, 2023
-  date: '2023-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:p2g8aNsByqUC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:fPk4N6BV_jEC
-  title: GA4GH Passport standard for digital identity and access permissions
-  authors:
-  - C Voisin
-  - M Linden
-  - SOM Dyke
-  - SR Bowers
-  - P Alper
-  - MP Barkley
-  - '...'
-  publisher: Cell Genomics 1 (2), 2021
-  date: '2021-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:fPk4N6BV_jEC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:qUcmZB5y_30C
-  title: 'From data repositories to submission portals: rethinking the role of domain-specific
-    databases in CollecTF'
-  authors:
-  - "S K\u0131l\u0131\xE7"
-  - DM Sagitova
-  - S Wolfish
-  - B Bely
-  - M Courtot
-  - S Ciufo
-  - T Tatusova
-  - '...'
-  publisher: Database 2016, baw055, 2016
-  date: '2016-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:qUcmZB5y_30C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:aqlVkmm33-oC
-  title: 'flowCL: ontology-based cell population labelling in flow cytometry'
-  authors:
-  - M Courtot
-  - J Meskas
-  - AD Diehl
-  - R Droumeva
-  - R Gottardo
-  - A Jalali
-  - '...'
-  publisher: Bioinformatics 31 (8), 1337-1339, 2015
-  date: '2015-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:aqlVkmm33-oC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:u_35RYKgDlwC
-  title: Empirical validation of an automated approach to data use oversight
-  authors:
-  - MN Cabili
-  - J Lawson
-  - A Saltzman
-  - G Rushton
-  - "P O\u2019Rourke"
-  - J Wilbanks
-  - '...'
-  publisher: Cell Genomics 1 (2), 2021
-  date: '2021-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:u_35RYKgDlwC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:Y0pCki6q_DkC
-  title: Overcoming the ontology enrichment bottleneck with quick term templates
-  authors:
-  - P Rocca-Serra
-  - A Ruttenberg
-  - MJ O'Connor
-  - PL Whetzel
-  - D Schober
-  - '...'
-  publisher: Applied ontology 6 (1), 13-22, 2011
-  date: '2011-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:Y0pCki6q_DkC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:l7t_Zn2s7bgC
-  title: 'The GA4GH Phenopacket schema: A computable representation of clinical data
-    for precision medicine'
-  authors:
-  - JOB Jacobsen
-  - M Baudis
-  - GS Baynam
-  - JS Beckmann
-  - S Beltran
-  - '...'
-  publisher: medRxiv, 2021.11. 27.21266944, 2021
-  date: '2021-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:l7t_Zn2s7bgC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:ns9cj8rnVeAC
-  title: Overcoming the ontology enrichment bottleneck with quick term templates
-  authors:
-  - B Peters
-  - A Ruttenberg
-  - J Greenbaum
-  - M Courtot
-  - R Brinkman
-  - P Whetzel
-  - '...'
-  publisher: Nature Precedings, 1-1, 2009
-  date: '2009-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:ns9cj8rnVeAC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:4TOpqqG69KYC
-  title: 'The logic of surveillance guidelines: an analysis of vaccine adverse event
-    reports from an ontological perspective'
-  authors:
-  - M Courtot
-  - RR Brinkman
-  - A Ruttenberg
-  publisher: PloS one 9 (3), e92632, 2014
-  date: '2014-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:4TOpqqG69KYC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:f2IySw72cVMC
-  title: Features of a FAIR vocabulary
-  authors:
-  - F Xu
-  - N Juty
-  - C Goble
-  - S Jupp
-  - H Parkinson
-  - M Courtot
-  publisher: Journal of Biomedical Semantics 14 (1), 6, 2023
-  date: '2023-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:f2IySw72cVMC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:mB3voiENLucC
-  title: Ten Simple Rules for Biomedical Ontology Development.
-  authors:
-  - M Courtot
-  - J Malone
-  - C Mungall
-  publisher: ICBO/BioCreative, 2016
-  date: '2016-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:mB3voiENLucC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:SP6oXDckpogC
-  title: Toward a common standard for data and specimen provenance in life sciences
-  authors:
-  - R Wittner
-  - P Holub
-  - C Mascia
-  - F Frexia
-  - "H M\xFCller"
-  - M Plass
-  - C Allocca
-  - '...'
-  publisher: Learning health systems 8 (1), e10365, 2024
-  date: '2024-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:SP6oXDckpogC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:a0OBvERweLwC
-  title: Recommendations for the formatting of Variant Call Format (VCF) files to
-    make plant genotyping data FAIR
-  authors:
-  - S Beier
-  - A Fiebig
-  - C Pommier
-  - I Liyanage
-  - M Lange
-  - PJ Kersey
-  - S Weise
-  - '...'
-  publisher: F1000Research 11, ELIXIR-231, 2022
-  date: '2022-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:a0OBvERweLwC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:ZeXyd9-uunAC
-  title: 'UniProt-GOA: A central resource for data integration and GO annotation.'
-  authors:
-  - M Courtot
-  - A Shypitsyna
-  - E Speretta
-  - A Holmes
-  - T Sawford
-  - T Wardell
-  - '...'
-  publisher: SWAT4LS 2015, 227-228, 2015
-  date: '2015-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:ZeXyd9-uunAC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:eQOLeE2rZwMC
-  title: Ontology representation and ANOVA analysis of vaccine protection investigation
-  authors:
-  - Y He
-  - Z Xiang
-  - T Todd
-  - M Courtot
-  - RR Brinkman
-  - J Zheng
-  - CJ Stoeckert Jr
-  - '...'
-  publisher: "Bio-Ontologies 2010: Semantic Applications in Life Sciences, 18th Annual\
-    \ \u2026, 2010"
-  date: '2010-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:eQOLeE2rZwMC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:XiSMed-E-HIC
-  title: 'The Canadian VirusSeq Data Portal and Duotang: open resources for SARS-CoV-2
-    viral sequences and genomic epidemiology'
-  authors:
-  - EE Gill
-  - B Jia
-  - CL Murall
-  - R Poujol
-  - MZ Anwar
-  - NS John
-  - J Richardsson
-  - '...'
-  publisher: Microbial Genomics 10 (10), 001293, 2024
-  date: '2024-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:XiSMed-E-HIC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:LkGwnXOMwfcC
-  title: Towards an Adverse Event Reporting Ontology.
-  authors:
-  - M Courtot
-  - RR Brinkman
-  publisher: ICBO, 2011
-  date: '2011-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:LkGwnXOMwfcC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:KxtntwgDAa4C
-  title: 'Accelerating cancer omics and precision oncology in health care and research:
-    a Lancet Oncology Commission'
-  authors:
-  - R Casolino
-  - AL Johns
-  - M Courtot
-  - RT Lawlor
-  - F De Lorenzo
-  - D Horgan
-  - '...'
-  publisher: The Lancet Oncology 24 (2), 123-125, 2023
-  date: '2023-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:KxtntwgDAa4C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:_FxGoFyzp5QC
-  title: "Building the OBO Foundry \xB2 One Policy at a Time"
-  authors:
-  - M Courtot
-  - C Mungall
-  - RR Brinkman
-  - A Ruttenberg
-  publisher: ''
-  date: '2011-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:_FxGoFyzp5QC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:HDshCWvjkbEC
-  title: 'Slim-o-matic: a Semi-Automated Way to Generate Gene Ontology Slims.'
-  authors:
-  - M Courtot
-  - AL Mitchell
-  - M Scheremetjew
-  - "JP Gonz\xE1lez"
-  - LI Furlong
-  - '...'
-  publisher: SWAT4LS 2016, 2016
-  date: '2016-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:HDshCWvjkbEC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:RHpTSmoSYBkC
-  title: Using OWL reasoning to support the generation of novel gene sets for enrichment
-    analysis
-  authors:
-  - DJ Osumi-Sutherland
-  - E Ponta
-  - M Courtot
-  - H Parkinson
-  - L Badi
-  publisher: Journal of biomedical semantics 9 (1), 10, 2018
-  date: '2018-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:RHpTSmoSYBkC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:L8Ckcad2t8MC
-  title: 'Cell, Chemical and Anatomical Views of the Gene Ontology: Mapping to a Roche
-    Controlled Vocabulary.'
-  authors:
-  - D Osumi-Sutherland
-  - E Ponta
-  - M Courtot
-  - HE Parkinson
-  - L Badi
-  publisher: SWAT4LS, 84-93, 2015
-  date: '2015-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:L8Ckcad2t8MC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:WF5omc3nYNoC
-  title: 'Reporting Adverse Events: Basis for a Common Representation.'
-  authors:
-  - M Courtot
-  - RR Brinkman
-  - A Ruttenberg
-  publisher: ICBO, 2011
-  date: '2011-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:WF5omc3nYNoC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:08ZZubdj9fEC
+  - Andres Felipe Melani De La Hoz
+  - Jochen Weile
+  - Pratham Hemlani
+  - Elif Tuzlali
+  - Sarah Ridd
+  - Brandon Chan
+  - Lauren K. Hughes
+  - Kathy Chun
+  - Harriet Feilotter
+  - Daria Grafodatskaya
+  - Jordan Lerner-Ellis
+  - Laila Schenkel
+  - Amanda Smith
+  - Andrea Vaags
+  - Hong Wang
+  - Raymond H. Kim
+  - Lincoln Stein
+  - Benjamin Haibe-Kains
+  - Melanie Courtot
+  publisher: openRxiv
+  date: '2025-08-26'
+  link: https://doi.org/hct9d7
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/gigascience/giaf038
   title: 'Overture: an open-source genomics data platform'
   authors:
-  - M Shiell
-  - R Bajari
-  - D Andric
-  - J Eubank
-  - BF Chan
-  - AJ Richardsson
-  - A Ali
-  - '...'
-  publisher: GigaScience 14, giaf038, 2025
+  - Mitchell Shiell
+  - Rosi Bajari
+  - Dusan Andric
+  - Jon Eubank
+  - Brandon F Chan
+  - Anders J Richardsson
+  - Azher Ali
+  - Bashar Allabadi
+  - Yelizar Alturmessov
+  - Jared Baker
+  - Ann Catton
+  - Kim Cullion
+  - Daniel DeMaria
+  - Patrick Dos Santos
+  - Henrich Feher
+  - Francois Gerthoffert
+  - Minh Ha
+  - Robin A Haw
+  - Atul Kachru
+  - Alexandru Lepsa
+  - Alexis Li
+  - Rakesh N Mistry
+  - Hardeep K Nahal-Bose
+  - Aleksandra Pejovic
+  - Samantha Rich
+  - Leonardo Rivera
+  - "Ciar\xE1n Sch\xFCtte"
+  - Edmund Su
+  - Robert Tisma
+  - Jaser Uddin
+  - Chang Wang
+  - Alex N Wilmer
+  - Linda Xiang
+  - Junjun Zhang
+  - Lincoln D Stein
+  - Vincent Ferretti
+  - "M\xE9lanie Courtot"
+  - Christina K Yung
+  publisher: GigaScience
   date: '2025-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:08ZZubdj9fEC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:D03iK_w7-QYC
-  title: ELIXIR biovalidator for semantic validation of life science metadata
-  authors:
-  - I Liyanage
-  - T Burdett
-  - B Droesbeke
-  - K Erdos
-  - R Fernandez
-  - A Gray
-  - '...'
-  publisher: Bioinformatics 38 (11), 3141-3142, 2022
-  date: '2022-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:D03iK_w7-QYC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:1sJd4Hv_s6UC
-  title: Towards a Common Standard for Data and Specimen Provenance in Life Sciences
-  authors:
-  - P Holub
-  - R Wittner
-  - C Mascia
-  - F Frexia
-  - "H M\xFCller"
-  - M Plass
-  - C Allocca
-  - '...'
-  publisher: ''
-  date: '2021-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:1sJd4Hv_s6UC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:M3ejUd6NZC8C
-  title: 'Semantic models in biomedicine: Building interoperating ontologies for biomedical
-    data representation and processing in pharmacovigilance'
-  authors:
-  - M Courtot
-  publisher: University of British Columbia, 2014
-  date: '2014-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:M3ejUd6NZC8C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:KlAtU1dfN6UC
-  title: Diagnostic criteria and clinical guidelines standardization to automate case
-    classification.
-  authors:
-  - M Courtot
-  - J Zheng
-  - CJ Stoeckert Jr
-  - RR Brinkman
-  - A Ruttenberg
-  publisher: ICBO, 101-104, 2013
-  date: '2013-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:KlAtU1dfN6UC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:B3FOqHPlNUQC
-  title: 'Abstract A006: Data Curation and Knowledge Integration Pipeline for Biomarker
-    Discovery'
-  authors:
-  - S Majoros
-  - M Shiell
-  - J Wang
-  - J Richardsson
-  - QM Trinh
-  - R Marcellus
-  - '...'
-  publisher: Clinical Cancer Research 31 (13_Supplement), A006-A006, 2025
-  date: '2025-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:B3FOqHPlNUQC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:tS2w5q8j5-wC
-  title: 'Fixing the plumbing: Building interoperability between wastewater genomic
-    surveillance datasets and systems using the PHA4GE contextual data specification'
-  authors:
-  - J Paull
-  - C Barclay
-  - R Cameron
-  - D Dooley
-  - I Gill
-  - D Abraham
-  - R Arteaga
-  - '...'
-  publisher: OSF, 2025
-  date: '2025-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:tS2w5q8j5-wC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:sSrBHYA8nusC
-  title: 'VO: The Vaccine Ontology'
-  authors:
-  - J Zheng
-  - AY Lin
-  - A Huffman
-  - AM Masci
-  - R Racz
-  - G Wu
-  - K Roan
-  - E Ong
-  - '...'
-  publisher: bioRxiv, 2025.08. 12.669998, 2025
-  date: '2025-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:sSrBHYA8nusC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:vRqMK49ujn8C
-  title: 'P136: Data model and portal development supporting centralization of genetic
-    information in a provincial research network'
-  authors:
-  - E Tuzlali
-  - L Xiang
-  - L Hughes
-  - B Chan
-  - P Dos Santos
-  - R Mistry
-  - A Catton
-  - '...'
-  publisher: Genetics in Medicine Open 3, 102980, 2025
-  date: '2025-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:vRqMK49ujn8C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:tOudhMTPpwUC
-  title: "Development of the Ontario Hereditary Cancer Research Network, a unified\
-    \ registry as a resource for individuals with inherited cancer syndromes: an observational\
-    \ registry \u2026"
-  authors:
-  - KM Farncombe
-  - LK Hughes
-  - E Tuzlali
-  - MR Akbari
-  - IL Andrulis
-  - M Aronson
-  - '...'
-  publisher: BMJ open 14 (11), e087023, 2024
-  date: '2024-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:tOudhMTPpwUC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:uWQEDVKXjbEC
-  title: ELIXIR biovalidator for semantic validation of life science metadata (vol
-    38, pg 3141, 2022)
-  authors:
-  - I Liyanage
-  - T Burdett
-  - B Droesbeke
-  - K Erdos
-  - R Fernandez
-  - A Gray
-  - '...'
-  publisher: BIOINFORMATICS 39 (1), 2023
-  date: '2023-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:uWQEDVKXjbEC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:WbkHhVStYXYC
-  title: SNP matrix of barley collection from german ex-situ genbank IPK.
-  authors:
-  - S Beier
-  - A Fiebig
-  - C Pommier
-  - I Liyanage
-  - M Lange
-  - PJ Kersey
-  - S Weise
-  - '...'
-  publisher: Leibniz Institute of Plant Genetics and Crop Plant Research, 2022
-  date: '2022-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:WbkHhVStYXYC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:P5F9QuxV20EC
-  title: Where does an Ontology start?
-  authors:
-  - H Harmse
-  - M Courtot
-  - W Read
-  - N Matentzoglu
-  - D Osumi-Sutherland
-  - '...'
-  publisher: ICBO, 1, 2019
-  date: '2019-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:P5F9QuxV20EC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:lSLTfruPkqcC
-  title: Basic Formal Ontology 2.0
-  authors:
-  - M Almeida
-  - J Bona
-  - M Brochhausen
-  - W Ceusters
-  - M Courtot
-  - R Dipert
-  - '...'
-  publisher: ''
-  date: '2015-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:lSLTfruPkqcC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:8k81kl-MbHgC
-  title: 'Adverse events following immunization: reporting standardization, automatic
-    case classification and signal detection (poster)'
-  authors:
-  - M Courtot
-  - RR Brinkman
-  - A Ruttenberg
-  publisher: International Conference on Biomedical Ontology (ICBO) 2012, 2012
-  date: '2012-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:8k81kl-MbHgC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:0EnyYjriUFMC
-  title: 'Knowledge representation in Health Research: the modeling of Adverse Events
-    Following Immunization (EC abstract)'
-  authors:
-  - M Courtot
-  publisher: "International Conference on Biomedical Ontology (ICBO) 2012 - Early\
-    \ Career \u2026, 2012"
-  date: '2012-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:0EnyYjriUFMC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:UebtZRa9Y70C
-  title: Adverse Events Following Immunization
-  authors:
-  - M Courtot
-  - RR Brinkman
-  - A Ruttenberg
-  publisher: International Conference on Biomedical Ontology (ICBO) 2012, 2012
-  date: '2012-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:UebtZRa9Y70C
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:EUQCXRtRnyEC
-  title: 'Technical Note OntoFox: web-based support for ontology reuse'
-  authors:
-  - Z Xiang
-  - M Courtot
-  - RR Brinkman
-  - A Ruttenberg
-  - Y He
-  publisher: ''
-  date: '2010-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:EUQCXRtRnyEC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:738O_yMBCRsC
-  title: 'Erratum: The Systems Biology Graphical Notation'
-  authors:
-  - A Luna
-  - U Dogrusoz
-  - Y Matsuoka
-  - K Wegner
-  - H Kawaji
-  - S Sahle
-  - SE Boyd
-  - '...'
-  publisher: Nature Biotechnology 27, 864-864, 2009
-  date: '2009-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:738O_yMBCRsC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:O3NaXMp0MMsC
-  title: 'MIREOT: the Minimum Information to Reference an External Ontology Term'
-  authors:
-  - A Ruttenberg
-  - M Courtot
-  - F Gibson
-  - A Lister
-  - J Malone
-  - D Schober
-  - '...'
-  publisher: Nature Precedings, 1-1, 2009
-  date: '2009-01-01'
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:O3NaXMp0MMsC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
-- id: ceQ3BE0AAAAJ:K3LRdlH-MEoC
-  title: Common Infrastructure for National Cohorts in Europe, Canada, and Africa-CINECA
-  authors:
-  - UO UTartu
-  - SR Mbiyavanga
-  - HJ Westra
-  - M Courtot
-  - J Dursi
-  - M Linden
-  publisher: ''
-  date: ''
-  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ceQ3BE0AAAAJ&pagesize=100&citation_for_view=ceQ3BE0AAAAJ:K3LRdlH-MEoC
-  gsid: ceQ3BE0AAAAJ
-  plugin: google-scholar.py
-  file: google-scholar.yaml
+  link: https://doi.org/hbk7cw
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1136/bmjopen-2024-087023
   title: 'Development of the Ontario Hereditary Cancer Research Network, a unified
     registry as a resource for individuals with inherited cancer syndromes: an observational
@@ -1384,6 +478,51 @@
   publisher: Scientific Data
   date: '2023-05-19'
   link: https://doi.org/gsmcc9
+  orcid: 0000-0002-9551-6370
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/lrh2.10365
+  title: Toward a common standard for data and specimen provenance in life sciences
+  authors:
+  - Rudolf Wittner
+  - Petr Holub
+  - Cecilia Mascia
+  - Francesca Frexia
+  - "Heimo M\xFCller"
+  - Markus Plass
+  - Clare Allocca
+  - Fay Betsou
+  - Tony Burdett
+  - Ibon Cancio
+  - Adriane Chapman
+  - Martin Chapman
+  - "M\xE9lanie Courtot"
+  - Vasa Curcin
+  - Johann Eder
+  - Mark Elliot
+  - Katrina Exter
+  - Carole Goble
+  - Martin Golebiewski
+  - Bron Kisler
+  - Andreas Kremer
+  - Simone Leo
+  - "Sheng Lin\u2010Gibson"
+  - Anna Marsano
+  - Marco Mattavelli
+  - Josh Moore
+  - Hiroki Nakae
+  - Isabelle Perseil
+  - Ayat Salman
+  - James Sluka
+  - "Stian Soiland\u2010Reyes"
+  - "Caterina Strambio\u2010De\u2010Castillia"
+  - Michael Sussman
+  - Jason R. Swedlow
+  - Kurt Zatloukal
+  - "J\xF6rg Geiger"
+  publisher: Learning Health Systems
+  date: '2023-04-18'
+  link: https://doi.org/hchhpq
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
   file: orcid.yaml
@@ -1621,7 +760,7 @@
   - Claus Weiland
   - Melissa A. Haendel
   - Peter N. Robinson
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2021-11-30'
   link: https://doi.org/gtcf4n
   orcid: 0000-0002-9551-6370
@@ -2023,7 +1162,7 @@
   - Jie Zheng
   - Christopher J. Mungall
   - Bjoern Peters
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2021-06-02'
   link: https://doi.org/gtcf43
   orcid: 0000-0002-9551-6370
@@ -2071,8 +1210,8 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.15252/msb.20199110
-  title: '<scp>SBML</scp>Level 3: an extensible format for the exchange and reuse
-    of biological models'
+  title: 'SBML Level 3: an extensible format for the exchange and reuse of biological
+    models'
   authors:
   - Sarah M Keating
   - Dagmar Waltemath
@@ -2408,7 +1547,7 @@
   - Fiona SL Brinkman
   - William WL Hsiao
   - Gary Van Domselaar
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2018-07-31'
   link: https://doi.org/gkxpc7
   orcid: 0000-0002-9551-6370
@@ -2554,7 +1693,7 @@
   - Christopher J Mungall
   - Melissa A Haendel
   - Helen Parkinson
-  publisher: Cold Spring Harbor Laboratory
+  publisher: openRxiv
   date: '2017-03-20'
   link: https://doi.org/gjrksr
   orcid: 0000-0002-9551-6370
@@ -2922,7 +2061,7 @@
   - Michael Hucka
   - "Nicolas Le Nov\xE8re"
   publisher: Molecular Systems Biology
-  date: '2011-01-01'
+  date: '2011-10-25'
   link: https://doi.org/cmng7p
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
@@ -2979,7 +2118,7 @@
   - Jessica A Turner
   - Jie Zheng
   publisher: Journal of Biomedical Semantics
-  date: '2010-06-01'
+  date: '2010-06-22'
   link: https://doi.org/gtcf7q
   orcid: 0000-0002-9551-6370
   plugin: orcid.py
@@ -3001,27 +2140,11 @@
 - id: eid:2-s2.0-84872831891
   title: Ontology representation and ANOVA analysis of vaccine protection investigation
   publisher: 'Bio-Ontologies 2010: Semantic Applications in Life Sciences'
-  date: '2010-07-09'
+  date: '2022-05-31'
   link: http://europepmc.org/abstract/CTX/C7512
   orcid: 0000-0002-9551-6370
-  plugin: sources.py
-  file: sources.yaml
-  image: https://www.researchgate.net/profile/Yongqun-He/publication/257869977/figure/fig4/AS:293941552402453@1447092535422/Ontological-representation-of-a-vaccine-protection-assay-and-related-variables-The_Q320.jpg
-  authors:
-  - Yongqun He
-  - Zuoshuang Xiang
-  - Thomas Todd
-  - "M\xE9lanie Courtot"
-  - Ryan Brinkman
-  - Jie Zheng
-  - Christian J. Stoeckert Jr.
-  - James Malone
-  - Philippe Rocca-Serra
-  - Susanna Assunta Sansone
-  - Jennifer Fostel
-  - Larisa N. Soldatova
-  - Bjoern Peters
-  - Alan Ruttenberg
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1038/npre.2009.3970.1
   title: Overcoming the Ontology Enrichment Bottleneck with Quick Term Templates
   authors:
@@ -3136,21 +2259,11 @@
 - id: eid:2-s2.0-84885705904
   title: The OWL of Biomedical Investigations
   publisher: 'Proceedings of the Fifth OWLED Workshop on OWL: Experiences and Directions'
-  date: '2008-10-26'
+  date: '2022-05-31'
   link: http://europepmc.org/abstract/CTX/C7511
   orcid: 0000-0002-9551-6370
-  plugin: sources.py
-  file: sources.yaml
-  image: http://webont.org/owled/owl.png
-  authors:
-  - "M\xE9lanie Courtot"
-  - William J. Bug
-  - Frank Gibson
-  - Allyson L. Lister
-  - James Malone
-  - Daniel Schober
-  - Ryan R Brinkman
-  - Alan Ruttenberg
+  plugin: orcid.py
+  file: orcid.yaml
 - id: other-id:c7516
   title: Adding semantics in kinetics models of biochemical pathways
   publisher: Proceedings of the 2nd International Symposium on experimental standard
@@ -3198,12 +2311,8 @@
 - id: other-id:c7517
   title: 'Semantic models in biomedicine: Building interoperating ontologies for biomedical
     data representation and processing in pharmacovigilance'
-  date: '2014-05-22'
-  link: https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0167454
+  date: '2022-05-27'
+  link: http://europepmc.org/abstract/CTX/C7517
   orcid: 0000-0002-9551-6370
-  plugin: sources.py
-  file: sources.yaml
-  authors:
-  - Melanie Courtot
-  image: https://cdn.freebiesupply.com/logos/large/2x/ubc-logo-png-transparent.png
-  publisher: University of British Columbia
+  plugin: orcid.py
+  file: orcid.yaml
