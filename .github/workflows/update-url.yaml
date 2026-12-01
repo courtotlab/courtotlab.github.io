@@ -21,7 +21,7 @@ jobs:
     steps:
       # for debugging
       - name: Print contexts
-        uses: crazy-max/ghaction-dump-context@v1
+        uses: crazy-max/ghaction-dump-context@v3
 
       - name: Get Pages url
         id: pages
