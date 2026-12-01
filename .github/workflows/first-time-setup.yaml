@@ -15,7 +15,7 @@ jobs:
     steps:
       # for debugging
       - name: Print contexts
-        uses: crazy-max/ghaction-dump-context@v1
+        uses: crazy-max/ghaction-dump-context@v3
 
       - name: Create Pages branch
         uses: peterjgrainger/action-create-branch@v2.4.0
