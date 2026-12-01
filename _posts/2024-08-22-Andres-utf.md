@@ -1,5 +1,5 @@
 ---
-title: Andres awarded UoT scholarhips
+title: Andres awarded UoT scholarships
 author: melanie-courtot
 tags: funding, team
 image: images/members/Andres.jpeg

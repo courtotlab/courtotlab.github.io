@@ -37,7 +37,7 @@ Preparing this keynote talk was very energizing as I had the chance to really th
 
 I do want to mention 3 incredible scientists that have been guides, mentors and friends:
 
-- [Fiona Brinkman](https://www.brinkman.mbb.sfu.ca/fiona-brinkman) was my post-doctoral fellowhip's supervisor at Simon Fraser University. She gave me a first inside peek at what it means to be a PI and continues to awe me with her ongoing drive.
+- [Fiona Brinkman](https://www.brinkman.mbb.sfu.ca/fiona-brinkman) was my post-doctoral fellowship's supervisor at Simon Fraser University. She gave me a first inside peek at what it means to be a PI and continues to awe me with her ongoing drive.
 - [Melissa Haendel](https://en.wikipedia.org/wiki/Melissa_Haendel) is an amazing role model. We worked together on many projects, and quite frankly, I don't know how she does it all AND manages to support her colleagues and find time to provide feedback on life and science.
 - [Helen Parkinson](https://www.ebi.ac.uk/people/person/helen-parkinson/) is such a source of inspiration and so dedicated to make her team succeed; she taught me, amongst many other things, that being a good manager means supporting the people you work with, and making sure they have a path to success. 
 

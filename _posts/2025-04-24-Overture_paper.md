@@ -17,7 +17,7 @@ Overture is already powering major international efforts like ICGC-ARGO and GA4G
 
 🔗 Read the paper <a href="https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf038/8119128">here</a>.
 
-🛠️ Overture is avwailable from the <a href="https://www.overture.bio/">Overture.bio</a> website.
+🛠️ Overture is available from the <a href="https://www.overture.bio/">Overture.bio</a> website.
 
 {%
   include figure.html

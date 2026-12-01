@@ -104,7 +104,7 @@
   image: "/images/tools/GDC.png"
   description: US-based unified data repository that enables data sharing across cancer genomic studies.
   repo: https://github.com/NCI-GDC
-  link: https://portal.kidsfirstdrc.org/login
+  link: https://portal.gdc.cancer.gov/
   tags:
     - resource
 - title: Kids First
@@ -155,3 +155,9 @@
   link: https://dockstore.org/
   tags:
   - software
+- title: LEI (LLM-based Extraction of Information)
+  image: "/images/news/20250829_LEI_flower.png"
+  description: LLM-based extraction of structured data from clinical documents, applied to the Ontario Hereditary Cancer Research Network registry.
+  link: https://www.medrxiv.org/content/10.1101/2025.08.20.25334127v1
+  tags:
+    - software
