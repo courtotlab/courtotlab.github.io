@@ -29,7 +29,7 @@ jobs:
         uses: crazy-max/ghaction-dump-context@v3
 
       - name: Checkout branch contents
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Install Ruby packages
         uses: ruby/setup-ruby@v1

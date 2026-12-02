@@ -33,17 +33,17 @@ jobs:
         uses: crazy-max/ghaction-dump-context@v3
 
       - name: Checkout branch contents
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
           ref: ${{ github.head_ref }}
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
 
       - name: Setup Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
           cache: "pip"
           cache-dependency-path: "**/requirements.txt"
+          python-version: "3.11"
 
       - name: Install Python packages
         run: |
@@ -53,18 +53,20 @@ jobs:
         run: python _cite/cite.py || echo "::warning::cite.py reported errors, check the log"
         timeout-minutes: 15
         
-      - name: Check if citations changed
-        id: changed
-        uses: tj-actions/verify-changed-files@v13
-        with:
-          files: |
-            _data/citations.yaml
+      - id: changed
+        name: Check if citations changed
+        run: |
+          if [ -n "$(git status --porcelain -- _data/citations.yaml)" ]; then
+            echo "files_changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "files_changed=false" >> "$GITHUB_OUTPUT"
+          fi
 
-      - name: Commit updated citations to branch
-        if: |
+      - if: |
           steps.changed.outputs.files_changed == 'true' &&
           inputs.open-pr != true
-        uses: stefanzweifel/git-auto-commit-action@v4
+        name: Commit updated citations to branch
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "Update citations"
 

@@ -30,7 +30,7 @@ jobs:
           enablement: false
 
       - name: Checkout branch contents
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       # update link to site in readme
       - name: Update readme
@@ -51,16 +51,18 @@ jobs:
               contents = `Visit ${replace} 🚀\n\n` + contents;
             writeFileSync(file, contents);
 
-      - name: Check if readme changed
-        id: changed
-        uses: tj-actions/verify-changed-files@v13
-        with:
-          files: |
-            README.md
+      - id: changed
+        name: Check if readme changed
+        run: |
+          if [ -n "$(git status --porcelain -- README.md)" ]; then
+            echo "files_changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "files_changed=false" >> "$GITHUB_OUTPUT"
+          fi
 
-      - name: Commit changed files
-        if: steps.changed.outputs.files_changed == 'true'
-        uses: stefanzweifel/git-auto-commit-action@v4
+      - if: steps.changed.outputs.files_changed == 'true'
+        name: Commit changed files
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "Update url"
 
