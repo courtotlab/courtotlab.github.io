@@ -16,10 +16,11 @@ permissions:
 jobs:
   build-preview:
     # needs: update-citations
+    if: github.event.pull_request.head.repo.full_name == github.repository
     secrets: inherit
     uses: ./.github/workflows/build-preview.yaml
 
   update-citations:
-    if: github.event.action != 'closed'
+    if: github.event.action != 'closed' && github.event.pull_request.head.repo.full_name == github.repository
     secrets: inherit
     uses: ./.github/workflows/update-citations.yaml
