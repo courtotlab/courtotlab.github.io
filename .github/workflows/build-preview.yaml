@@ -25,11 +25,17 @@ jobs:
       - name: Print contexts
         uses: crazy-max/ghaction-dump-context@v3
 
-      - name: Checkout branch contents
+      - if: github.event.action != 'closed'
+        name: Checkout branch contents
         uses: actions/checkout@v7
         with:
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
           ref: ${{ github.head_ref }}
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+
+      # a merged PR's branch is already deleted, and removing its preview needs only this repository
+      - if: github.event.action == 'closed'
+        name: Checkout base branch to remove preview
+        uses: actions/checkout@v7
 
       - name: Install Ruby packages
         if: github.event.action != 'closed'

@@ -14,11 +14,12 @@ permissions:
   pull-requests: write
 
 jobs:
-  update-citations:
-    uses: ./.github/workflows/update-citations.yaml
-    secrets: inherit
-
   build-preview:
     # needs: update-citations
-    uses: ./.github/workflows/build-preview.yaml
     secrets: inherit
+    uses: ./.github/workflows/build-preview.yaml
+
+  update-citations:
+    if: github.event.action != 'closed'
+    secrets: inherit
+    uses: ./.github/workflows/update-citations.yaml

@@ -69,6 +69,7 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "Update citations"
+          file_pattern: _data/citations.yaml
 
       - name: Open pull request with updated citations
         if: |
