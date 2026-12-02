@@ -25,7 +25,7 @@ His work contributes to CHARM (Cell-free DNA in Hereditary and High-Risk Maligna
   height="150px"
 %}
 
-The award is a $100,000 investment, including $50,000 from Health Canada and $50,000 in matching funds, and runs from September 2026 to August 2027. It is also a mentorship opportunity: [Trevor Pugh](https://pughlab.org/) and I are delighted to be Tony's mentors on the project.
+The award is a CAD 100,000 investment, including CAD 50,000 from Health Canada and CAD 50,000 in matching funds, and runs from September 2026 to August 2027. It is also a mentorship opportunity: [Trevor Pugh](https://pughlab.org/) and I are delighted to be Tony's mentors on the project.
 
 You can read more about the project, and hear from Tony about why he went into cancer research, in [the MOHCCN feature](https://www.marathonofhopecancercentres.ca/our-research/project/mining-the-medical-record--combining-clinical-histories-with-cell-free-dna-for-riskprediction-in-hereditary-cancer).
 
