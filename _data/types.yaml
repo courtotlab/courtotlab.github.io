@@ -230,3 +230,15 @@ package:
   icon: fa-solid fa-box
   text: Package
   tooltip: Package
+
+# CV buttons (member pages)
+
+cv-full:
+  icon: fa-solid fa-file-pdf
+  text: Full CV
+  tooltip: Full CV (PDF)
+
+cv-short:
+  icon: fa-solid fa-file-pdf
+  text: Short CV
+  tooltip: Short CV (PDF)
