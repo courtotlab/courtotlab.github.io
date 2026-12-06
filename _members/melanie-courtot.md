@@ -9,6 +9,8 @@ links:
   github: mcourtot
   home-page: https://medbio.utoronto.ca/faculty/courtot
   orcid: 0000-0002-9551-6370
+  cv-full: /members/20261206_Courtot_full_CV.pdf
+  cv-short: /members/20261206_Courtot_short_CV.pdf
   #twitter: mcourtot
 ---
 
